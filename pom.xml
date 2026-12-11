@@ -23,7 +23,7 @@
   <parent>
     <groupId>net.tirasa.connid</groupId>
     <artifactId>connid</artifactId>
-    <version>1.6.1.1</version>
+    <version>1.6.2.0</version>
   </parent>
     
   <groupId>net.tirasa.connid.bundles</groupId>
@@ -63,7 +63,7 @@
   </ciManagement>
 
   <properties>
-    <connid.version>1.6.1.1</connid.version>
+    <connid.version>1.6.2.0</connid.version>
     <ldaptive.version>2.5.1</ldaptive.version>
     <testcontainers.version>1.21.4</testcontainers.version>
 
